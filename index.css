@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header {
+    padding: 25px 0;
+    background-color: #fff;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+    margin-left: 20px; 
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.hero {
+    padding: 120px 0 60px 0;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    color: #000000;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+.image-source {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+}
+
+.image-source a {
+    color: #555;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.image-source a:hover {
+    color: #333;
+    text-decoration: underline;
+}
+
+.services {
+    padding: 40px 0 80px 0;
+    background-color: #fff;
+}
+
+.services-grid {
+    display: grid;
+    max-width: 800px;
+    margin: 0 auto;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.service-card {
+    padding: 15px 10px;
+    text-align: center;
+    border: 1px solid #eee;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    min-height: 120px;
+}
+
+.service-card.consultations {
+    background-image: url('https://c.pxhere.com/images/a5/da/446cda2613980ec9a8c234f66da4-1433629.jpg!d');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.service-card.strategy {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGsNeaP7gqqdjX9IFGca3fRV4vxYGeDqRBpWSEUQDo92ssRIsC');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.service-card.investment {
+    background-image: url('https://img.freepik.com/premium-photo/business-people-brainstorming-discussion-corporate-concept_53876-2523.jpg?semt=ais_hybrid&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.service-card.marketing {
+    background-image: url('https://www.sicher-im-netz.de/wp-content/uploads/2025/02/Siba_icon_landscape.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.service-card.startups {
+    background-image: url('https://img.archiexpo.com.ru/images_ae/photo-mg/151488-19332371.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.service-card.anti-crisis {
+    background-image: url('https://img.freepik.com/premium-vector/capital-icon-vector-image-can-be-used-investing_120816-135565.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.158);
+    z-index: 1;
+}
+
+.service-card h3 {
+    font-size: 14px;
+    color: #000000;
+    font-weight: 600;
+    margin-top: 0px;
+    position: relative;
+    z-index: 2;
+}
+
+.service-card.consultations h3,
+.service-card.strategy h3,
+.service-card.investment h3,
+.service-card.marketing h3,
+.service-card.startups h3,
+.service-card.anti-crisis h3 {
+    color: white;
+    margin-top: 0px;
+}
+
+footer {
+    padding: 30px 0;
+    background-color: #353535;
+    text-align: center;
+    color: #ffffff;
+    font-size: 10px;
+}
+
+@media (max-width: 992px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+        margin-right: 20px;
+    }
+    
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+    
+    nav ul.active {
+        display: flex;
+    }
+    
+    nav ul li {
+        margin: 10px 0;
+        margin-left: 0;
+    }
+    
+    .hero h1 {
+        font-size: 36px;
+    }
+    
+    .hero p {
+        font-size: 16px;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 400px;
+        gap: 10px;
+    }
+    
+    .service-card {
+        min-height: 100px;
+        padding: 10px 5px;
+    }
+    
+    .service-card h3 {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+    }
+}
